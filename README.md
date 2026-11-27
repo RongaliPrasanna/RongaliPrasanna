@@ -3,7 +3,7 @@
 ###  Data Scientist
 
 <p align="center">
-  <img src="C:\Users\Prasanna Rongali\Downloads\Prasanna.png (2).jpeg" width="350"/>
+  <img src=""C:\Users\Prasanna Rongali\Downloads\Prasanna.png (2).jpeg"" width="350"/>
 </p>
 
 
